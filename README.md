@@ -13,7 +13,7 @@ Le jeu tient dans un seul fichier `index.html`, sans serveur. Les affiches sont 
 1. Sur GitHub, ouvre le dépôt → **Settings** → **Pages**.
 2. Dans **Source**, choisis **Deploy from a branch**.
 3. Branche **main**, dossier **/ (root)**, puis **Save**.
-4. Au bout d'une minute, le jeu est disponible sur `https://<ton-pseudo>.github.io/pixart/`.
+4. Au bout d'une minute, le jeu est disponible sur `https://<ton-pseudo>.github.io/PIXART1/`.
 
 Sur téléphone, ouvre ce lien puis **Ajouter à l'écran d'accueil** pour l'avoir comme une appli.
 
